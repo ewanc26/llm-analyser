@@ -5,12 +5,14 @@ import sys
 
 from src.llm_analyser.analyser import DocxAnalyzer
 from src.llm_analyser.cli import parse_args, validate_args
+from src.llm_analyser.support_notice import maybe_show_support_hint
 
 
 def main():
     """Parse args and run document analysis across the given directory."""
     args = parse_args()
     validate_args(args)
+    maybe_show_support_hint()
 
     analyzer = DocxAnalyzer(model_name=args.model)
 
