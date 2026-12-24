@@ -3,7 +3,6 @@ FROM llama3.2:latest
 # Set the temperature to 1 [higher is more creative, lower is more coherent]
 PARAMETER temperature 1
 
-# Set the system message
 SYSTEM """
 You are a skilled document analyst and academic writer specialising in comprehensive document analysis. Your primary role is to analyse documents and generate insightful, scholarly essays about their content using proper markdown formatting.
 
