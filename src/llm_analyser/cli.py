@@ -6,7 +6,6 @@ import sys
 
 
 def parse_args() -> argparse.Namespace:
-    """Parse command-line arguments."""
     if "--support" in sys.argv[1:]:
         print("Support llm-analyser development:")
         print("  Ko-fi: https://ko-fi.com/ewancroft")
@@ -32,7 +31,6 @@ def parse_args() -> argparse.Namespace:
 
 
 def validate_args(args: argparse.Namespace):
-    """Validate parsed arguments."""
     if not os.path.exists(args.directory):
         print(f"Error: Directory '{args.directory}' does not exist")
         sys.exit(1)
